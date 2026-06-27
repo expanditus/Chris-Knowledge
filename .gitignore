@@ -1,0 +1,13 @@
+# OS Files
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Obsidian Workspace (machine-specific)
+.obsidian/workspace.json
+
+# Temporary files
+*.tmp
+*.bak
